@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Speed Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="Layer">
+        <div id="modal">
+            <button>Start Typing</button>
+        </div>
+    </div>
+    <header>
+        <section style="display: flex; gap: 0.4rem">
+            <section>
+                <h2><img src="assets/images/logo-small.svg" /></h2>
+            </section>
+            <section>
+                <h3 style="color: white">Typing Speed Test</h3>
+                <p>Type as fast as you can in 60 seconds</p>
+            </section>
+        </section>
+        <section>
+            <img src="assets/images/sun.svg" />
+        </section>
+    </header>
+    <nav>
+        <section style="display: flex; gap: 1.5rem; justify-content: start; padding-left: 5rem;">
+            <h4 style="font-weight: normal;" id="TimeTitle">Time: <span
+                    style="font-weight: bold;" id="time">0:60</span></h4>
+        </section>
+        <section style="padding-right: 5rem; display: flex; gap: 0.5rem;">
+            <div>
+                <h4 style="font-weight: normal;">Difficulty: </h4>
+            </div>
+            <div style="display: flex; gap: 0.5rem;">
+                <button id="easy">Easy</button>
+                <button id="medium">Medium</button>
+                <button id="hard">Hard</button>
+            </div>
+        </section>
+    </nav>
+    <main>
+        <input type="text" id="hiddenInput">
+        <p id="text"></p>
+        <audio id="correctSound" src="assets/sound/creatorshome-keyboard-click-327728 (2).mp3"></audio>
+        <audio id="errorSound" src="assets/sound/universfield-error-call-to-attention-129258.mp3"></audio>
+    </main>
+    <footer>
+        <button id="restart" style="display: flex; gap: 0.5rem; justify-content: center; align-items: center;">
+            <h4>Restart</h4>
+            <div style="display: flex; justify-content: center; align-items: center;">
+                <img src="assets/images/icon-restart.svg" />
+            </div>
+        </button>
+        <div>
+            <p id="footer">Developed By Ahmad Erfan Yousofi - Frontend Developer</p>
+        </div>
+    </footer>
+</body>
+<script src="script.js"></script>
+
+</html>
