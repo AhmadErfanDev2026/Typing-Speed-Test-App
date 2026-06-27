@@ -172,19 +172,19 @@ const timerInterval = () => {
 
 // Phase 8: Restart
 const restart = () => {
-        restartbtn.addEventListener('click', () => {
-            clearInterval(game.myInterval)
+    restartbtn.addEventListener('click', () => {
+        clearInterval(game.myInterval)
+        game.counter = 60
+        timer.innerHTML = '0:60'
+        game.currentIndex = 0
+        hiddenInput.value = ''
+        const spans = document.querySelectorAll('#text span')
+        spans.forEach((span) => {
+            span.style.color = '#64748B'
             timerInterval()
-            game.counter = 60
-            timer.innerHTML = '0:60'
-            game.currentIndex = 0
-            hiddenInput.value = ''
-            const spans = document.querySelectorAll('#text span')
-            spans.forEach((span) => {
-                span.style.color = '#64748B'
-            })
         })
-    }
+    })
+}
 // Phase 8: End
 
 // Phase 9: Show Text in Page
