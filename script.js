@@ -55,6 +55,7 @@ const TimeTitle = document.querySelector('#TimeTitle')
 const Difficulty = document.querySelector('div>h4')
 const correctSound = document.querySelector('#correctSound')
 const errorSound = document.querySelector('#errorSound')
+const gameoverSound = document.querySelector('#gameoverSound')
 const footer = document.querySelector('#footer')
 Layer.style.display = 'block'
 // Phase 2: End
@@ -144,6 +145,7 @@ const timerInterval = () => {
         game.counter--
         if (game.counter <= 0) {
             clearInterval(game.myInterval)
+            gameoverSound.play()
             paragraph.innerHTML = ''
             hiddenInput.value = ''
             Layer.style.display = 'flex'
